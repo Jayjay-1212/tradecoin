@@ -1,0 +1,49 @@
+{
+  "pairs": [
+    {
+      "coin_a": "TRUMP/USDT:USDT",
+      "coin_b": "FIL/USDT:USDT",
+      "entry_z": 2.5,
+      "exit_z": 0.3,
+      "lookback_window": 48,
+      "confirm_drop": 0.5,
+      "allocation_pct": 0.20
+    },
+    {
+      "coin_a": "1000SHIB/USDT:USDT",
+      "coin_b": "ARB/USDT:USDT",
+      "entry_z": 2.0,
+      "exit_z": 0.3,
+      "lookback_window": 60,
+      "confirm_drop": 0.5,
+      "allocation_pct": 0.20
+    },
+    {
+      "coin_a": "DOGE/USDT:USDT",
+      "coin_b": "WLD/USDT:USDT",
+      "entry_z": 2.0,
+      "exit_z": 0.5,
+      "lookback_window": 60,
+      "confirm_drop": 0.5,
+      "allocation_pct": 0.20
+    },
+    {
+      "coin_a": "HBAR/USDT:USDT",
+      "coin_b": "ONDO/USDT:USDT",
+      "entry_z": 2.0,
+      "exit_z": 0.3,
+      "lookback_window": 48,
+      "confirm_drop": 0.5,
+      "allocation_pct": 0.20
+    },
+    {
+      "coin_a": "UNI/USDT:USDT",
+      "coin_b": "FIL/USDT:USDT",
+      "entry_z": 2.0,
+      "exit_z": 0.3,
+      "lookback_window": 60,
+      "confirm_drop": 0.5,
+      "allocation_pct": 0.20
+    }
+  ]
+}
